@@ -6,3 +6,6 @@
 
 <img src="img/er.svg">
 
+Пользовательские сценарии проекта:
+
+<img src="img/uc.svg">
